@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="CarlBank — Tu banco de confianza. Soluciones financieras modernas, cuentas de ahorro, tarjetas de crédito y préstamos personalizados.">
+    <title>CarlBank — Banca Personal y Comercial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ========== BARRA SUPERIOR ========== -->
+    <div class="top-bar">
+        <div class="container">
+            <nav class="top-bar__links">
+                <a href="#" class="active">Personal</a>
+                <a href="#">Comercial</a>
+                <a href="#">Empresarial</a>
+                <a href="#">Inversiones</a>
+            </nav>
+            <div class="top-bar__actions">
+                <a href="#">Sucursales y Cajeros</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== HEADER PRINCIPAL ========== -->
+    <header class="header">
+        <div class="container">
+
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <span class="logo__icon">CB</span>
+                CarlBank
+            </a>
+
+            <!-- Navegación con Dropdowns CSS -->
+            <ul class="main-nav">
+
+                <!-- Cuentas -->
+                <li>
+                    <a href="#">Cuentas <span class="nav-arrow"></span></a>
+                    <div class="dropdown">
+                        <div class="dropdown__column">
+                            <h4 class="dropdown__title">Cuentas de Ahorro</h4>
+                            <ul class="dropdown__list">
+                                <li><a href="#">Cuenta de Ahorros Premium <span>Rentabilidad superior con acceso
+                                            flexible</span></a></li>
+                                <li><a href="#">Cuenta Nómina CarlBank <span>Recibe tu salario con beneficios
+                                            exclusivos</span></a></li>
+                                <li><a href="#">Ahorro Programado <span>Alcanza tus metas con depósitos
+                                            automáticos</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown__column">
+                            <h4 class="dropdown__title">Cuentas Corrientes</h4>
+                            <ul class="dropdown__list">
+                                <li><a href="#">Cuenta Corriente Clásica <span>Manejo diario de tus finanzas sin
+                                            complicaciones</span></a></li>
+                                <li><a href="#">Cuenta Digital CarlBank <span>100% en línea, sin filas ni
+                                            papeles</span></a></li>
+                                <li><a href="#">Cuenta Joven <span>Diseñada para menores de 25 años</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Tarjetas -->
+                <li>
+                    <a href="#">Tarjetas <span class="nav-arrow"></span></a>
+                    <div class="dropdown">
+                        <div class="dropdown__column">
+                            <h4 class="dropdown__title">Tarjetas de Crédito</h4>
+                            <ul class="dropdown__list">
+                                <li><a href="#">Visa CarlBank Platinum <span>Acumula puntos en cada compra
+                                            internacional</span></a></li>
+                                <li><a href="#">Mastercard CarlBank Gold <span>Beneficios premium y seguro de viaje
+                                            incluido</span></a></li>
+                                <li><a href="#">Tarjeta CarlBank Cashback <span>Recibe devolución en todas tus
+                                            compras</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown__column">
+                            <h4 class="dropdown__title">Tarjetas de Débito</h4>
+                            <ul class="dropdown__list">
+                                <li><a href="#">Débito CarlBank Clásica <span>Acceso inmediato a tus fondos en cualquier
+                                            lugar</span></a></li>
+                                <li><a href="#">Débito Contactless <span>Paga con solo acercar tu tarjeta</span></a>
+                                </li>
+                                <li><a href="#">Tarjeta Virtual CarlBank <span>Compras en línea seguras y sin tarjeta
+                                            física</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Préstamos -->
+                <li>
+                    <a href="#">Préstamos <span class="nav-arrow"></span></a>
+                    <div class="dropdown">
+                        <div class="dropdown__column">
+                            <h4 class="dropdown__title">Préstamos Personales</h4>
+                            <ul class="dropdown__list">
+                                <li><a href="#">Préstamo Personal Flexible <span>Hasta RD$2,000,000 con tasa
+                                            competitiva</span></a></li>
+                                <li><a href="#">Préstamo de Consolidación <span>Unifica tus deudas en una sola
+                                            cuota</span></a></li>
+                                <li><a href="#">Préstamo Educativo <span>Invierte en tu futuro académico</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown__column">
+                            <h4 class="dropdown__title">Préstamos de Vivienda</h4>
+                            <ul class="dropdown__list">
+                                <li><a href="#">Préstamo Hipotecario <span>Financia tu hogar con plazos de hasta 25
+                                            años</span></a></li>
+                                <li><a href="#">Préstamo para Remodelación <span>Mejora y transforma tu
+                                            espacio</span></a></li>
+                                <li><a href="#">Préstamo de Vehículo <span>Conduce tu auto nuevo con cuotas
+                                            accesibles</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Seguros -->
+                <li>
+                    <a href="#">Seguros</a>
+                </li>
+
+                <!-- Banca Digital -->
+                <li>
+                    <a href="#">Banca Digital</a>
+                </li>
+
+            </ul>
+
+            <!-- Botón de Acceso -->
+            <a href="#" class="btn-access">
+                <span class="btn-access__icon">⟩</span>
+                Acceso en Línea
+            </a>
+
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <span class="hero__badge">✦ Nuevo en CarlBank</span>
+                <h1 class="hero__title">Tu futuro financiero comienza hoy</h1>
+                <p class="hero__subtitle">
+                    Descubre soluciones bancarias diseñadas para tu estilo de vida. Cuentas sin
+                    comisiones ocultas, préstamos con tasas preferenciales y la banca digital más
+                    moderna del mercado.
+                </p>
+                <a href="#" class="hero__btn">
+                    Más información
+                    <span class="hero__btn-arrow">→</span>
+                </a>
+            </div>
+            <div class="hero__stats">
+                <div>
+                    <div class="hero__stat-number">+500K</div>
+                    <div class="hero__stat-label">Clientes activos</div>
+                </div>
+                <div>
+                    <div class="hero__stat-number">120+</div>
+                    <div class="hero__stat-label">Sucursales</div>
+                </div>
+                <div>
+                    <div class="hero__stat-number">99.9%</div>
+                    <div class="hero__stat-label">Disponibilidad digital</div>
+                </div>
+                <div>
+                    <div class="hero__stat-number">24/7</div>
+                    <div class="hero__stat-label">Soporte al cliente</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTOS (GRILLA) ========== -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Productos Destacados</span>
+                <h2 class="section-title">Soluciones que se adaptan a ti</h2>
+                <p class="section-subtitle">Explora nuestros productos diseñados para ayudarte a alcanzar tus objetivos
+                    financieros con confianza y seguridad.</p>
+            </div>
+            <div class="products__grid">
+
+                <div class="product-card">
+                    <div class="product-card__icon">🏦</div>
+                    <h3 class="product-card__title">Cuentas de Ahorro</h3>
+                    <p class="product-card__desc">Haz crecer tu dinero con tasas de interés competitivas y acceso
+                        inmediato a tus fondos desde cualquier dispositivo.</p>
+                    <a href="#" class="product-card__link">Conocer más →</a>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__icon">💳</div>
+                    <h3 class="product-card__title">Tarjetas de Crédito</h3>
+                    <p class="product-card__desc">Acumula puntos, obtén devoluciones y disfruta de beneficios exclusivos
+                        en cada compra que realices.</p>
+                    <a href="#" class="product-card__link">Conocer más →</a>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__icon">🏠</div>
+                    <h3 class="product-card__title">Préstamos</h3>
+                    <p class="product-card__desc">Desde tu primera vivienda hasta proyectos personales, te financiamos
+                        con plazos flexibles y tasas justas.</p>
+                    <a href="#" class="product-card__link">Conocer más →</a>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__icon">📱</div>
+                    <h3 class="product-card__title">Banca Digital</h3>
+                    <p class="product-card__desc">Gestiona tus finanzas desde tu celular: transferencias, pagos de
+                        servicios y consultas en tiempo real.</p>
+                    <a href="#" class="product-card__link">Conocer más →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BENEFICIOS ========== -->
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits__grid">
+                <div class="benefits__image" role="img" aria-label="Persona gestionando sus finanzas"></div>
+                <div>
+                    <div class="section-header" style="text-align:left;">
+                        <span class="section-tag">¿Por qué CarlBank?</span>
+                        <h2 class="section-title">Tu confianza es nuestra prioridad</h2>
+                    </div>
+                    <div class="benefits__list">
+
+                        <div class="benefit-item">
+                            <div class="benefit-item__icon">🔒</div>
+                            <div>
+                                <h4 class="benefit-item__title">Seguridad de primer nivel</h4>
+                                <p class="benefit-item__desc">Protegemos tus datos y transacciones con tecnología de
+                                    cifrado avanzado y autenticación multifactor.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-item__icon">⚡</div>
+                            <div>
+                                <h4 class="benefit-item__title">Transferencias instantáneas</h4>
+                                <p class="benefit-item__desc">Envía y recibe dinero en segundos, sin importar el banco
+                                    destino ni la hora del día.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-item__icon">🎯</div>
+                            <div>
+                                <h4 class="benefit-item__title">Asesoría personalizada</h4>
+                                <p class="benefit-item__desc">Nuestros asesores financieros te guían para tomar las
+                                    mejores decisiones de inversión y ahorro.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-item__icon">🌐</div>
+                            <div>
+                                <h4 class="benefit-item__title">Presencia global</h4>
+                                <p class="benefit-item__desc">Opera internacionalmente con nuestra red de corresponsales
+                                    y alianzas en más de 30 países.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2 class="cta-banner__title">Abre tu cuenta en minutos</h2>
+            <p class="cta-banner__text">Únete a más de 500,000 clientes que confían en CarlBank para gestionar sus
+                finanzas de forma inteligente.</p>
+            <a href="#" class="cta-banner__btn">Comenzar ahora →</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+
+                <!-- Columna: Marca -->
+                <div>
+                    <div class="footer__brand-name">
+                        <span class="footer__brand-icon">CB</span>
+                        CarlBank
+                    </div>
+                    <p class="footer__brand-desc">
+                        Más de 20 años brindando soluciones financieras innovadoras. Tu tranquilidad y crecimiento
+                        económico son nuestra misión.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">𝕏</a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram">ig</a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+
+                <!-- Columna: Productos -->
+                <div>
+                    <h4 class="footer__heading">Productos</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Cuentas de Ahorro</a></li>
+                        <li><a href="#">Tarjetas de Crédito</a></li>
+                        <li><a href="#">Préstamos Personales</a></li>
+                        <li><a href="#">Préstamo Hipotecario</a></li>
+                        <li><a href="#">Seguros</a></li>
+                        <li><a href="#">Inversiones</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna: Canales -->
+                <div>
+                    <h4 class="footer__heading">Canales</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Banca en Línea</a></li>
+                        <li><a href="#">App CarlBank Móvil</a></li>
+                        <li><a href="#">Cajeros Automáticos</a></li>
+                        <li><a href="#">Sucursales</a></li>
+                        <li><a href="#">Centro de Llamadas</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna: Contacto -->
+                <div>
+                    <h4 class="footer__heading">Contacto</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">809‑555‑2277</a></li>
+                        <li><a href="#">info@carlbank.com</a></li>
+                        <li><a href="#">Av. Winston Churchill #45</a></li>
+                        <li><a href="#">Santo Domingo, Rep. Dom.</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2026 CarlBank. Todos los derechos reservados.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Entidad regulada por la Superintendencia de Bancos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
